@@ -2,48 +2,51 @@
 
 Executable to-do. Tier 2 rewrites this file each week. Top section = do now.
 
-> **Rewritten by Tier 2, 2026-11-23.** Live-page status changes come from Tier 1's ACTION VERIFICATION
-> section in `reports/EVIDENCE-2026-11-23.md`, not from assumption. **No new Tier 3 implementation report
+> **Rewritten by Tier 2, 2026-11-30.** Live-page status changes come from Tier 1's ACTION VERIFICATION
+> section in `reports/EVIDENCE-2026-11-30.md`, not from assumption. **No new Tier 3 implementation report
 > since the last rewrite** (newest is still `reports/IMPLEMENTATION-2026-10-05.md`, folded in on
-> 2026-10-12), so there is no new out-of-band knowledge to import. **The page is unchanged for an eighth
-> consecutive week** — a mechanical field-by-field diff found zero substantive changes, so no on-page work
-> is added. Two changes on Tier 2's own judgement, argued in `reports/STRATEGY-2026-11-23.md`:
-> **(1) the Zillow / Realtor.com profile item reached the explicit 2026-11-23 review date set for it last
-> week with no movement, so it drops to "## Next up"** — not Backlog, because it stays genuinely easy and
-> is traffic-only; **(2) a new one-minute ask is added at "Do now" item 2 — the name or email of the
-> marketing contact at Coldwell Banker Danforth**, which is the single missing fact blocking the rank-2
-> link target, the strongest domain realistically available. The Search Console reading is now **carried 3
-> weeks** and is called out as required: it holds a "Do now" slot one final week, then merges into the
-> scheduled December monthly ask rather than carrying indefinitely as a separate weekly item.
+> 2026-10-12), so there is no new out-of-band knowledge to import. **The page is unchanged for a NINTH
+> consecutive week** — a mechanical diff of 162 fields found zero substantive changes, so no on-page work
+> is added. Two changes this week, argued in `reports/STRATEGY-2026-11-30.md`:
+> **(1) the Search Console reading leaves "Do now" exactly as was written down last week** — it had its
+> stated final week and now merges into the scheduled **monthly** ask, next due the first Tier 2 run of
+> December (2026-12-07). It is *(carried 4 weeks)* and is called out as required: not blocked, not too
+> hard, resolved by rescheduling rather than by a fifth weekly re-listing.
+> **(2) the Zillow / Realtor.com profile item returns from "## Next up" to the third "Do now" slot** —
+> it is unblocked, five minutes, and the board thinned to two live asks. It is **traffic only** and must
+> never be counted toward the link goal.
+> One new fact for the record, needing nothing from the owner: **`windermere.com` began serving a
+> Cloudflare challenge (HTTP 403)** after nine weeks of clean fetches. One more attempt next run, then
+> dormant — the same rule applied to `compass.com`. Its unit #506 was never a price comp.
 > Standing blocker unchanged: the Coldwell Banker broker admin is signed out. Settled fact carried forward:
 > the CB listing-detail page for MLS #2556157 is not publicly discoverable.
 
-## ⭐ Milestone: the first inbound link is live and holding — eight weeks
+## ⭐ Milestone: the first inbound link is live and holding — nine weeks
 
 `https://omar-senghore.cbdanforth.com/` carries
 `<a href="https://eastlakeview503.relahq.com/">1550 Eastlake Ave E #503 — Riva Condominium, Seattle.</a>`
 in its About Me section — **followed**, no `rel="nofollow"`, server-rendered. Verified by Tier 1 on
 2026-10-05 and **re-verified byte-identical on 2026-10-12, 2026-10-19, 2026-10-26, 2026-11-02, 2026-11-09,
-2026-11-16 and 2026-11-23** — eight consecutive weeks holding. External links: **0 → 1**.
+2026-11-16, 2026-11-23 and 2026-11-30** — nine consecutive weeks holding. External links: **0 → 1**.
 
 Three measures still disagree, and all three stay recorded rather than collapsing into the flattering one:
 
 | Measure | Reading | Worth |
 |---|---|---|
-| Tier 1 direct fetch | **1** | Authoritative. Re-confirmed 2026-11-23. |
+| Tier 1 direct fetch | **1** | Authoritative. Re-confirmed 2026-11-30. |
 | Weekly automated mention search | 0 | A floor. Has never been able to see this domain. |
 | Search Console → Links (2026-10-05) | 0 | Real but lagging — Google had not re-crawled the bio page. |
 
 **One link is still one link, and inbound links remain the single biggest lever on this listing.** The
 Search Console reading that would settle the real count was asked for on 2026-11-02 and is **still
-unanswered after three weeks** — it is "Do now" item 3 below.
+unanswered after four weeks**; from today it is a **monthly** ask, due 2026-12-07 — see "## Next up".
 
 ## Do now
 
-_(week of 2026-11-23 — all on-page work is finished; everything below is off-page. The page has now been
-byte-for-byte unchanged for eight consecutive weeks, which is the correct state.)_
+_(week of 2026-11-30 — all on-page work is finished; everything below is off-page. The page has now been
+byte-for-byte unchanged for nine consecutive weeks, which is the correct state.)_
 
-### 1. Email *The Registry* about the building (~3 minutes) *(carried 1 week)* — still the best free link ask on the list
+### 1. Email *The Registry* about the building (~3 minutes) *(carried 2 weeks)* — still the best free link ask on the list
 
 *The Registry* is a Pacific Northwest real-estate news publication. It is the one target on our whole
 list that is free, reachable, topically perfect **and has never been tried**. It is also a completely
@@ -76,7 +79,12 @@ useful local data point is what actually gets used — and a mention that gets u
 Reply **"registry emailed"** when it has gone, or **"registry declined"** if they come back with a no.
 Either answer is worth having.
 
-### 2. Tell us who handles marketing at Coldwell Banker Danforth (~1 minute) — **NEW this week, best effort-to-value ratio on the board**
+**Two-week note.** This is its second week at the top. It stays because it is the only free, never-tried,
+topically-perfect target left on the ranked list, and three minutes is a fair ask for the best remaining
+link on the board. It is not open-ended: if it has not moved by **2026-12-14** it goes to Backlog under the
+same rule that parked the urbnlivn, brokerage, Eastlake Community Council and Virtual Tour asks.
+
+### 2. Tell us who handles marketing at Coldwell Banker Danforth (~1 minute) *(carried 1 week)* — still the best effort-to-value ratio on the board
 
 This is one line in Slack, not a task. Rank 2 in `state/competitors.json` → `link_targets` is a link from
 **`www.cbdanforth.com`** — the brokerage's own site, a **stronger domain than your bio subdomain**, and
@@ -93,52 +101,48 @@ for you to write.
 If there is genuinely nobody — no marketing person, no office admin who handles agent web pages — reply
 **"no brokerage contact"** and the item closes for good instead of sitting in Backlog.
 
-### 3. Read your Search Console "Top linking sites" number (~2 minutes) *(carried 3 weeks)*
+### 3. Add your site to the "Website" field on your Zillow and Realtor.com agent profiles (~5 minutes each) — **promoted back from "Next up" this week**
 
-This is the authoritative reading of the one thing that matters most. It was asked for on 2026-11-02 and
-no answer has come back.
-
-1. Go to `https://search.google.com/search-console` and sign in.
-2. Pick the property for **eastlakeview503.relahq.com**.
-3. In the left menu click **Links**.
-4. Look at the box headed **Top linking sites**.
-
-Reply in Slack with the **"External links / Total"** number and any site names listed — even if it still
-says **"No data"**, that is a real answer and worth sending. Expected: `omar-senghore.cbdanforth.com`,
-total 1.
-
-**Carried-3-weeks note (2026-11-23).** Called out as required. This item is **not blocked and not too
-hard** — four clicks, about two minutes, on an account you own. It is also the single measurement this
-whole system is built to produce, so it is not being retired to Backlog like the outreach emails. Instead
-it stops being a *weekly* item: this is its **final week in "Do now"**, and from the first Tier 2 run of
-December it is folded into the scheduled **monthly** Search Console ask. Re-listing a two-minute read for
-a fourth and fifth week costs the list more credibility than the reminder is worth.
-
-
-## Next up (not this week)
-
-- **Add your site to the "Website" field on your Zillow and Realtor.com agent profiles — DEMOTED FROM
-  "Do now" 2026-11-23** *(was carried 3 weeks)*. On 2026-11-16 this item was given one more week with the
-  rule written down in advance: **if it had not moved by 2026-11-23 it drops here.** That date is today,
-  Tier 1 reports no movement either way (third-party profile pages are not fetched), so the rule is applied
-  as written. It goes to **"Next up", not Backlog** — it is not blocked and not too hard, it is just
-  unglamorous, and it should not hold a "Do now" slot ahead of real link work. Rank 5 in
-  `state/competitors.json` → `link_targets`. Do it whenever you feel like it, in about five minutes per
-  profile:
+Rank 5 in `state/competitors.json` → `link_targets`. It was parked on 2026-11-23 so it would not sit ahead
+of real link work; with the board down to two live asks there is room for it, and it is the only unblocked
+item left that needs nothing from anyone but you.
 
   - Zillow: `https://www.zillow.com/agent-profile/` → sign in → **Edit profile**.
   - Realtor.com: `https://www.realtor.com/realestateagents/` → claim/sign in → **Edit**.
 
-  On each profile find the field labelled **Website**, **Personal website** or **My website** and paste:
+On each profile find the field labelled **Website**, **Personal website** or **My website** and paste:
 
-  ```
-  https://eastlakeview503.relahq.com/
-  ```
+```
+https://eastlakeview503.relahq.com/
+```
 
-  Reply **"profiles updated"**. **Read this before counting it as a win:** both fields are `nofollow`. They
-  pass **no ranking credit** and **must never be counted toward the link goal** — your confirmed link count
-  stays at **1** after doing this. What they give you is free referral traffic from exactly the right
-  audience. A traffic win, not an SEO one, and still worth ten minutes.
+Reply **"profiles updated"**.
+
+**Read this before counting it as a win:** both fields are `nofollow`. They pass **no ranking credit** and
+**must never be counted toward the link goal** — your confirmed link count stays at **1** after doing this.
+What they give you is free referral traffic from exactly the right audience. A traffic win, not an SEO one,
+and still worth ten minutes.
+
+## Next up (not this week)
+
+- **Read your Search Console "Top linking sites" number — NOW A MONTHLY ASK, next due 2026-12-07**
+  *(carried 4 weeks)*. **Called out as required (3+ weeks).** Being honest about why it moved rather than
+  being re-listed a fifth time: this item is **not blocked and not too hard** — four clicks, about two
+  minutes, on an account you own. It is also the single measurement this whole system exists to produce,
+  so it is **not** retired to Backlog like the outreach emails. On 2026-11-23 it was given its stated
+  final week in "Do now" with the rule written down in advance; that week has passed with no reading, so
+  the rule is applied as written and it becomes the scheduled **monthly** ask instead of a standing weekly
+  reminder. It will be asked again, in full, on the first Tier 2 run of December. Click path, unchanged:
+
+  1. Go to `https://search.google.com/search-console` and sign in.
+  2. Pick the property for **eastlakeview503.relahq.com**.
+  3. In the left menu click **Links**.
+  4. Look at the box headed **Top linking sites**.
+
+  Reply in Slack with the **"External links / Total"** number and any site names listed — even if it still
+  says **"No data"**, that is a real answer and worth sending. Expected: `omar-senghore.cbdanforth.com`,
+  total 1. Last reading: **2026-10-05 — External links Total 0** (Google had not yet re-crawled the bio
+  page). You can send it any time before 2026-12-07; it does not need to wait for the ask.
 
 - **✅ RESOLVED 2026-11-16 — `link_targets` restocked.** The maintainer task escalated on 2026-11-09 is
   done. Eight candidate domains were checked live with a browser UA; `state/competitors.json` →
@@ -359,7 +363,7 @@ a fourth and fifth week costs the list more credibility than the reminder is wor
   and it is the first one that will be genuinely informative.
 
 - **✅ First inbound link to the listing — DONE 2026-09-28, CONFIRMED LIVE BY TIER 1 2026-10-05, and
-  RE-CONFIRMED BYTE-IDENTICAL EVERY WEEK SINCE, THROUGH 2026-11-23 — eight consecutive weeks.** Rank-1 target in `link_targets`, carried 3 weeks,
+  RE-CONFIRMED BYTE-IDENTICAL EVERY WEEK SINCE, THROUGH 2026-11-30 — nine consecutive weeks.** Rank-1 target in `link_targets`, carried 3 weeks,
   closed. Path taken (per `reports/IMPLEMENTATION-2026-09-28-run2.md`): the broker admin's **Featured
   Listing** control only links CB's own listing page, so the owner used **My Website → About Me → Edit**
   and pasted this queue's drafted copy block with the first line linked. Verified by direct fetch: one

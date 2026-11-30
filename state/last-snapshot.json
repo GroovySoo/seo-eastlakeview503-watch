@@ -1,9 +1,9 @@
 {
  "schema_version": 3,
- "updated": "2026-11-23",
- "note": "Baseline as of 2026-11-23, written by Tier 2 from Tier 1 evidence with status=complete (27/27, no fetch failures). A mechanical field-by-field diff against the 2026-11-16 baseline found ZERO changed substantive values -- an EIGHTH consecutive byte-identical week on every on-page field. The only non-prose movement is known-noise: tracked-query top-5 domain sets shifted modestly (all four still target_present:false) and mentions.raw_domains_returned shifted (third_party_count still 0). No new Tier 3 implementation report since 2026-10-05, so no out-of-band knowledge was imported this run. Fields the observations JSON does not carry (compass.com and the other deep_fetch_dormant competitors, json_ld.agent_identity_settled, and the action_queue_verification history) are PRESERVED here with their provenance -- absent from a run's evidence is not the same as changed.",
- "source_evidence": "reports/EVIDENCE-2026-11-23.md",
- "source_observations": "state/observations-2026-11-23.json",
+ "updated": "2026-11-30",
+ "note": "Baseline as of 2026-11-30, written by Tier 2 from Tier 1 evidence with status=complete (26/27). A mechanical field-by-field diff against the 2026-11-23 baseline compared 162 fields and found ZERO changed substantive values on the target page -- a NINTH consecutive byte-identical week on every on-page field (title, meta description, canonical, robots absent, every og:*/twitter:* tag, all three JSON-LD blocks, H1, image/alt counts, both GA tags, llms.txt/sitemap.xml/robots.txt). The ONLY real movement anywhere this run is on a monitoring SOURCE, not on our page: windermere.com began serving a Cloudflare JS challenge (HTTP 403) after being fetchable 200 every prior week. Its title/price/json_ld_types are retained here as carried-forward values, flagged as NOT re-confirmed on 2026-11-30. Known-noise movement: tracked-query top-5 domain sets shifted slightly (all four still target_present:false); mentions.raw_domains_returned is identical to last week and third_party_count is still 0. No new Tier 3 implementation report since 2026-10-05 (newest unchanged), so no out-of-band knowledge was imported this run. Fields Tier 1 does not re-emit each run -- the four deep_fetch_dormant competitor entries and json_ld.agent_identity_settled -- are PRESERVED, not nulled: their absence from the observations JSON is scope, not a change.",
+ "source_evidence": "reports/EVIDENCE-2026-11-30.md",
+ "source_observations": "state/observations-2026-11-30.json",
  "first_run": "2026-09-11",
  "listing_status": "active",
  "indexable": "yes",
@@ -17,7 +17,7 @@
   "availability": "https://schema.org/InStock",
   "mls_number": "2556157",
   "year_built": 1997,
-  "note": "Unchanged from the 2026-11-16 baseline. No listing status change this run. One incidental 'pending' string match found inside third-party analytics JS ('pending finish' status label) -- not a listing-status indicator."
+  "note": "Unchanged from the 2026-11-23 baseline for a ninth consecutive week. No listing status change. The one incidental 'pending' string match is inside third-party analytics JS status labels ('pending finish'), not a listing-status indicator -- same as every prior run."
  },
  "indexation": {
   "x_robots_tag_header": null,
@@ -28,7 +28,7 @@
   "gsc_reading": "yes (GSC 2026-09-16: Indexed = 1, Not indexed = 0). No newer GSC reading available to Tier 1 this run.",
   "verbatim_phrase_query": null,
   "verbatim_phrase_result": "Not run this run, per 2026-09-18 scope change: Tier 1 no longer runs the verbatim-phrase check.",
-  "indexation_signal_note": "indexed retained at 'yes (GSC 2026-09-16)' per policy; not downgraded on the basis of any WebSearch result.",
+  "indexation_signal_note": "CLOSED on 2026-09-16 GSC evidence (Indexed = 1, Not indexed = 0). Retained as 'yes (GSC 2026-09-16)'. Never downgraded on a WebSearch miss -- the search tool cannot see Google's index and does not honour site:. The verbatim-phrase check has been out of Tier 1 scope since 2026-09-18 and was not run.",
   "out_of_band_note": "Indexation is CLOSED, do not reopen on a WebSearch miss (GSC 2026-09-16: Indexed = 1, Not indexed = 0)."
  },
  "meta": {
@@ -216,18 +216,18 @@
    "eastlakefoundation.org",
    "a.peek.us"
   ],
-  "note": "third_party_count = 0, measured fresh this run. No returned domain contains the literal target domain string -- same fuzzy keyword-match pattern as every prior run. No self-mention (github.com/GroovySoo) appeared. news.theregistryps.com did NOT appear this run (it had appeared in the 2026-11-16 raw results, coincidentally, before the outreach email was even a 'Do now' item -- not a signal either way). Automated search again did NOT surface omar-senghore.cbdanforth.com; direct re-fetch (see inbound_links) confirms it still links here."
+  "note": "third_party_count = 0 (HEADLINE KPI), measured fresh 2026-11-30 -- raw domain set is IDENTICAL to the 2026-11-23 reading. No returned domain contains the literal target domain string. No self-mention (github.com/GroovySoo) appeared. news.theregistryps.com did NOT appear this run; its single prior appearance (2026-11-16) predated the outreach ask, so neither presence nor absence is a signal. Automated search has never once surfaced the verified omar-senghore.cbdanforth.com link -- read this number as a FLOOR, not a count."
  },
  "inbound_links": {
   "external_links_observed": 1,
-  "external_links_observed_detail": "RE-VERIFIED BY TIER 1 DIRECT FETCH, 2026-11-23 -- EIGHTH consecutive week. https://omar-senghore.cbdanforth.com/ returns HTTP 200 and its server-rendered HTML still contains <a href=\"https://eastlakeview503.relahq.com/\">1550 Eastlake Ave E #503&mdash;Riva Condominium, Seattle.</a> in the About Me content block, with NO rel attribute (followed). Byte-identical to the 2026-11-16 re-verification.",
+  "external_links_observed_detail": "RE-VERIFIED BY TIER 1 DIRECT FETCH, 2026-11-30 -- NINTH consecutive week. https://omar-senghore.cbdanforth.com/ returns HTTP 200 and its server-rendered HTML still contains <a href=\"https://eastlakeview503.relahq.com/\">1550 Eastlake Ave E #503&mdash;Riva Condominium, Seattle.</a> in the About Me content block, with NO rel attribute (followed). Byte-identical to the 2026-11-23 re-verification.",
   "external_links_known": 0,
   "external_links_measurement_basis": "automated mention_query WebSearch only (third_party_count = 0 this run, measured fresh). KNOWN TO BE WRONG BY ONE every run since the link went live: it has never surfaced the verified cbdanforth.com link. Read it as a FLOOR. external_links_observed is the real number.",
   "external_links_verified": 0,
   "external_links_verification": "OUT-OF-BAND, Tier 3/owner, last reading taken 2026-10-05: External links Total 0, Internal links 0, all 'Top ...' panels 'No data'. NOT re-asked by Tier 1 -- GSC access belongs to the owner/Tier 2. No newer reading imported into this run's evidence.",
   "gsc_top_linking_sites": [],
   "gsc_top_linking_sites_status": "No newer reading available to Tier 1 this run.",
-  "note": "Inbound links remain the single biggest lever on this listing. The one confirmed link held an EIGHTH consecutive week (byte-identical direct fetch); no second link detected. No evidence this run of the Registry outreach email having been sent or of any new inbound link."
+  "note": "Inbound links remain the single biggest lever on this listing. The one confirmed link (omar-senghore.cbdanforth.com, followed, server-rendered) held a NINTH consecutive week, byte-identical by direct fetch. No second link detected by any method. No evidence the Registry outreach email has been sent. Authoritative Search Console count still unread since 2026-10-05; now folded into the scheduled monthly ask, next due the first Tier 2 run of December (2026-12-07)."
  },
  "tracked_queries": [
   {
@@ -254,7 +254,7 @@
     "commercialmls.com"
    ],
    "target_present": false,
-   "note": "Domain set shifted slightly from 2026-11-16 (ordinary search-tool noise); same domain family as prior runs."
+   "note": "Same domain family as prior runs; ordinary search-tool noise."
   },
   {
    "query": "Riva Condos #503 Seattle",
@@ -274,7 +274,7 @@
     "carmenhalstrom.withwre.com"
    ],
    "target_present": false,
-   "note": "Domain set shifted slightly from 2026-11-16 (ordinary search-tool noise); same domain family as prior runs."
+   "note": "Same domain family as prior runs; ordinary search-tool noise."
   },
   {
    "query": "Riva Condominium Seattle for sale",
@@ -295,7 +295,7 @@
     "weichert.com"
    ],
    "target_present": false,
-   "note": "apartments.com appears in this query's result set for the first time in tracked history -- a generic listings aggregator already seen on other tracked queries, not Riva/Eastlake-specific. Recorded as observed, not actioned."
+   "note": "apartments.com still present in this query's result set (first seen 2026-11-23); a generic listings aggregator, not Riva/Eastlake-specific. Recorded as observed, not actioned."
   },
   {
    "query": "eastlakeview503",
@@ -318,14 +318,14 @@
     "downtownla.com"
    ],
    "target_present": false,
-   "note": "Domain set shifted slightly from 2026-11-16. github.com (monitoring repo) absent again this run."
+   "note": "Domain set near-identical to 2026-11-23. github.com (monitoring repo) absent again this run."
   }
  ],
- "tracked_queries_note": "All four tracked queries returned target_present:false for the eighth consecutive week. Top-5 domain sets shifted modestly from the 2026-11-16 all-four-identical reading -- ordinary search-tool noise on a one-link page. One domain worth naming: apartments.com entered the top 5 for \"Riva Condominium Seattle for sale\" for the first time in tracked history, but it is a generic listings aggregator already present on two other tracked queries, NOT a Riva/Eastlake-specific competitor. No new relevant domain in any tracked top 5. Recorded as observed; not actioned.",
+ "tracked_queries_note": "All four tracked queries returned target_present:false for the ninth consecutive week. Top-5 domain sets are substantially the same families as 2026-11-23 (ordinary search-tool noise on a one-link page). No new relevant domain entered any tracked top 5 this run. Recorded as observed; not actioned.",
  "competitors": {
   "windermere.com": {
-   "fetchable": true,
-   "http_status": 200,
+   "fetchable": false,
+   "http_status": 403,
    "title": "MLS#2287238: 1550 Eastlake Avenue E 506, Seattle, WA 98102",
    "meta_description_present": true,
    "json_ld_types": [
@@ -340,10 +340,11 @@
    ],
    "visible_price": 385000,
    "unit": "#506",
-   "note": "1 bed / 1 bath - not a price comp. Title and HTTP status unchanged 2026-11-23. Visible price string '$385,000' confirmed still present (2 occurrences), plus unrelated '$399,950' string (1 occurrence). json_ld_types NOT re-extracted this run (title/price-string only, narrower fetch) -- carried forward from the 2026-10-19 full extraction.",
-   "last_verified": "2026-11-23",
-   "json_ld_types_provenance": "Last FULL reading, carried forward from the 2026-10-19 extraction.",
-   "visible_price_provenance": "Last FULL JSON-LD reading carried forward from 2026-10-19 (385000). Visible price string re-confirmed present on the page by direct fetch 2026-11-23."
+   "note": "NEW FETCH FAILURE 2026-11-30: HTTP 301 -> lowercase URL -> HTTP 403 Cloudflare JS challenge ('Just a moment...'), confirmed after one retry. Fetchable with HTTP 200 in EVERY prior run through 2026-11-23. title / meta_description_present / json_ld_types / visible_price / unit below are CARRIED FORWARD and were NOT re-confirmed on 2026-11-30. Unit #506 is 1 bed / 1 bath and has never been a price comp. Tier 2 decision 2026-11-30: one more attempt next run; if it fails a second consecutive time it moves to deep_fetch_dormant, the same rule applied to compass.com on 2026-11-16.",
+   "json_ld_types_provenance": "Last FULL reading, carried forward from the 2026-10-19 extraction. NOT re-confirmed 2026-11-30 (403).",
+   "visible_price_provenance": "Carried forward from the 2026-10-19 full JSON-LD reading (385000); visible price string last re-confirmed on the page 2026-11-23. NOT re-confirmed 2026-11-30 (403).",
+   "blocked_reason": "Cloudflare JS challenge ('Just a moment...', meta robots noindex,nofollow, CSP referencing challenges.cloudflare.com). Confirmed after 1 retry (2s pause, added Accept header) -- still 403.",
+   "last_verified_successfully": "2026-11-23"
   },
   "compass.com": {
    "fetchable": false,
@@ -431,19 +432,21 @@
   "note": "pagespeed_skip:true in state/competitors.json. Not called, not reported as a gap."
  },
  "action_queue_verification": {
-  "cb_listing_virtual_tour_link": "RETIRED TO \"## Backlog / blocked\" BY TIER 2 ON 2026-11-16 (was carried 5 weeks in \"Do now\"). The explicit review date set for it on 2026-11-09 was 2026-11-16; that date arrived with no movement reported by Tier 1, so the stated rule was applied, as it was to the urbnlivn, brokerage and ECC asks. NOT blocked and NOT too hard -- four steps, ~3 min -- parked purely because it has not been done, and because settled fact (2026-10-26) means Tier 1 can NEVER verify it from the page: no publicly discoverable CB listing-detail page exists for MLS #2556157. It can only ever close on the owner's word. Draft preserved in ACTION-QUEUE.md. Do NOT re-list in \"Do now\". Reopens on \"virtual tour added\"; closes for good on \"no virtual tour field\".",
-  "urbnlivn_email_sent": "NOT DONE, carried 7 weeks -> RETIRED TO \"## Backlog / blocked\" 2026-10-26. Do NOT re-list in \"Do now\". Same treatment and same reasoning as brokerage_email_sent: it was cut down twice (full paste-ready draft 2026-09-18, then the recipient looked up and verified 2026-10-19 -- matt@urban-living.com plus the contact form) and moved neither time. Seven listings is past the point where re-listing costs the weekly list more credibility than the item is worth. It remains rank 3 in link_targets ON THE MERITS and is still worth doing: their homepage mentions \"Riva\" three times. Draft and recipient preserved verbatim in ACTION-QUEUE.md. Reopens instantly on the owner reply \"urbnlivn emailed\" or \"urbnlivn declined\".",
-  "eastlake_community_council_email": "NOT DONE, carried 4 weeks -> HARD DEADLINE OF 2026-11-09 REACHED, so MOVED TO \"## Backlog / blocked\" 2026-11-09 under the same rule that parked the urbnlivn and brokerage emails. Do NOT re-list in \"Do now\". The deadline was set explicitly in ACTION-QUEUE.md on 2026-11-02 and Tier 1 reports no evidence either way, which under the rule as written means not moved. The item is not broken and not too hard (address info@eastlakeseattle.org verified, full paste-ready draft retained in Backlog, no login, ~3 min) -- it is blocked on owner action alone. Revives to \"Do now\" the moment the owner says the word. Was rank 4 in link_targets; retiring it EXHAUSTS the ranked list.",
-  "zillow_realtor_profile_website_field": "NOT DONE, carried 3 weeks -> DEMOTED TO \"## Next up\" 2026-11-23 by Tier 2. The explicit review date set for it on 2026-11-16 was 2026-11-23; that date arrived, Tier 1 reports no movement either way (third-party profile pages are not fetched), so the rule written in advance was applied as written. Sent to \"## Next up\" and deliberately NOT to \"## Backlog / blocked\": it is not blocked and not too hard, just unglamorous, and it must not hold a \"Do now\" slot ahead of real link work. Still explicitly TRAFFIC-ONLY: both fields are nofollow, pass no ranking credit, and MUST NOT be counted toward the link goal -- the confirmed link count stays 1 after doing this. Rank 5 in link_targets. Full click-path and paste value preserved in \"## Next up\". Closes on \"profiles updated\".",
-  "gsc_links_monthly_report": "CANNOT VERIFY FROM PAGE -- GSC access is the owner's. Asked 2026-11-02, still unanswered as of 2026-11-23 (3 weeks). CARRIED 3+ WEEKS, called out in reports/STRATEGY-2026-11-23.md as required. NOT retired to Backlog like the outreach emails: it is a four-click two-minute read on an account the owner holds, and it is the single measurement this system exists to produce. DECISION 2026-11-23: it holds \"Do now\" item 3 for a FINAL week, then stops being a weekly item and folds into the scheduled MONTHLY ask from the first Tier 2 run of December 2026. Not re-asked as a fresh monthly ask this run: 2026-11-23 is not the first run of the month. Previous reading 2026-10-05 (External links Total 0, \"No data\"). Expected answer: omar-senghore.cbdanforth.com, total 1.",
-  "wa_licence_number": "NOT DONE -- RETIRED TO \"## Backlog / blocked\" 2026-10-19, still there. Do NOT re-list in \"Do now\". Owner said \"skip for now\" 2026-09-26; re-raised once 2026-10-12 under a once-only rule with no reply. Reopens on \"licence added\", which Tier 1 can then confirm on the live page (the Rela side is page-visible).",
-  "brokerage_email_sent": "NOT DONE, carried 5 weeks -> MOVED TO \"## Backlog / blocked\" 2026-10-12, still there. Do NOT re-list in \"Do now\". Draft preserved in ACTION-QUEUE.md; reopens on \"brokerage contact: <name or email>\".",
-  "first_inbound_link_milestone": "DONE, re-confirmed by Tier 1 direct fetch 2026-11-23 -- EIGHTH consecutive week holding, byte-identical, HTTP 200, no rel=\"nofollow\". The system's #1 KPI. Stays in ACTION-QUEUE \"## Done\"; re-checked by Tier 1 direct fetch every run.",
-  "cb_danforth_bio_page_updated": "DONE and CLOSED 2026-10-05, re-confirmed live 2026-10-12, 2026-10-19, 2026-10-26 and 2026-11-02. Same event as first_inbound_link_milestone. Lives in ACTION-QUEUE \"## Done\".",
-  "rela_support_chase_item_5": "NARROWED 2026-10-26, not closed, and unchanged 2026-11-02: og:url confirmed still live, og:locale and twitter:card still absent, so item 5 remains TWO missing social tags. Stays in Backlog with the edited draft message in ACTION-QUEUE.md.",
-  "link_targets_list_exhausted": "RESOLVED 2026-11-16 -- the list is RESTOCKED and this entry is closed. The maintainer task escalated 2026-11-09 is done: eight candidate domains checked live with a browser UA, producing one genuinely new FREE target with a verified editorial address (The Registry, news.theregistryps.com, letters@theregistryps.com -- now rank 6 and FIRST in the new link_targets.draw_order, and \"Do now\" item 1), plus two PAID directory options at ranks 7-8 ranked last on purpose and explicitly not recommended, plus a rejected_candidates list recording four exclusions with reasons. Most important exclusion: lakeunionbeat.com is dead and re-registered as gambling spam despite still being cited as an Eastlake news source by a City of Seattle document -- a link from it would be actively harmful. THE REAL FINDING: the binding constraint on the #1 lever is no longer a shortage of targets. Ranks 3 and 4 (urbnlivn matt@urban-living.com, ECC info@eastlakeseattle.org) are free, one email each, and both recipients were RE-VERIFIED LIVE on 2026-11-16; they sit in Backlog only because the email was never sent.",
-  "registry_outreach_email": "NOT DONE, carried 1 week. \"Do now\" item 1 again for the week of 2026-11-23. Target: letters@theregistryps.com (rank 6 in link_targets, first in draw_order). Free, one email, ~3 min, paste-ready draft in ACTION-QUEUE.md, framed as a building/local-market source offer and explicitly NOT a link request. CANNOT VERIFY FROM PAGE: closes on the owner's word (\"registry emailed\"/\"registry declined\"), or on Tier 1 observing an actual inbound link from theregistryps.com, which would be the certifying event. Note: news.theregistryps.com appeared in the 2026-11-16 mention-query raw results and did NOT appear on 2026-11-23 -- coincidental either way, not a signal, since the first appearance predated the ask.",
-  "compass_deep_fetch_dormant": "NEW 2026-11-16, Tier 2 decision. compass.com moved from competitors.json deep_fetch to deep_fetch_dormant after a SECOND consecutive bot-mitigated HTTP 202 empty-body fetch failure, which was the trigger condition written into ACTION-QUEUE.md on 2026-11-09. Tier 1 reported the fact and left the call to Tier 2. URL and redirect target unchanged across every run, so this is bot mitigation, NOT a page change: title/meta (2026-11-02) and json_ld_types (2026-10-19) remain carried forward here with provenance rather than nulled. Reinstate to deep_fetch if it ever returns a body again. windermere.com is now the only weekly competitor deep fetch.",
-  "brokerage_contact_ask": "NEW 2026-11-23, Tier 2 decision -- \"Do now\" item 2, never asked before. This is an ask for ONE FACT, not a task: the name or email of the marketing contact at Coldwell Banker Danforth. Rank 2 in link_targets (www.cbdanforth.com) is the only target on the list blocked on a MISSING FACT rather than on owner inaction, and the domain is stronger than the agent bio subdomain that produced link #1. ~1 min, no login. CANNOT VERIFY FROM PAGE. Reopens the rank-2 email on \"brokerage contact: <name or email>\"; closes brokerage_email_sent for good on \"no brokerage contact\"."
+  "registry_outreach_email": "CANNOT VERIFY FROM PAGE. news.theregistryps.com did not appear in this run's mention-query raw results. No inbound link from theregistryps.com detected. Closes on the owner's word ('registry emailed'/'registry declined') or on Tier 1 observing an actual inbound link.",
+  "brokerage_contact_ask": "CANNOT VERIFY FROM PAGE. This is a request for a fact (name/email of a CB Danforth marketing contact), not a page state.",
+  "gsc_links_monthly_report": "CANNOT VERIFY FROM PAGE. GSC access belongs to the owner/Tier 2. No reading newer than 2026-10-05 available to Tier 1 this run.",
+  "first_inbound_link_milestone": "DONE -- re-confirmed by Tier 1 direct fetch 2026-11-30, NINTH consecutive week, byte-identical, HTTP 200, no rel=\"nofollow\".",
+  "zillow_realtor_profile_website_field": "CANNOT VERIFY FROM PAGE. Third-party agent-profile pages are not fetched by this system.",
+  "wa_licence_number": "NOT DONE. No licence-number string found anywhere in the fetched page body or JSON-LD this run.",
+  "rela_support_chase_items_1_through_8": "ALL NOT DONE / unchanged this run: (1) /sitemap.xml still 404. (2) robots.txt still Crawl-delay:10 with no Sitemap: line. (3) /llms.txt still returns the SPA page shell, not real content. (4) all 19 property photos still render alt=\"\". (5) og:locale and twitter:card still both absent. (6) H1 still reads 'Apt 503' not '#503'. (7) native Apartment block still uses numberOfRooms not numberOfBedrooms, and still has no amenityFeature/petsAllowed/containedInPlace on that block. (8) 0 of 23 img tags use loading=\"lazy\".",
+  "contained_in_place_link": "NOT DONE. 0 sitewide occurrences this run; ApartmentComplex block (block_2) still has no @id for the native Apartment block to reference.",
+  "cb_listing_virtual_tour_link": "RETIRED TO \"## Backlog / blocked\" BY TIER 2 ON 2026-11-16 (was carried 5 weeks in \"Do now\"). The explicit review date set for it on 2026-11-09 was 2026-11-16; that date arrived with no movement reported by Tier 1, so the stated rule was applied, as it was to the urbnlivn, brokerage and ECC asks. NOT blocked and NOT too hard -- four steps, ~3 min -- parked purely because it has not been done, and because settled fact (2026-10-26) means Tier 1 can NEVER verify it from the page: no publicly discoverable CB listing-detail page exists for MLS #2556157. It can only ever close on the owner's word. Draft preserved in ACTION-QUEUE.md. Do NOT re-list in \"Do now\". Reopens on \"virtual tour added\"; closes for good on \"no virtual tour field\". [CARRIED FORWARD from the 2026-11-23 snapshot: not separately re-reported by Tier 1 on 2026-11-30; these items are parked in ACTION-QUEUE.md -> Backlog and their state closes only on the owner's word.]",
+  "urbnlivn_email_sent": "NOT DONE, carried 7 weeks -> RETIRED TO \"## Backlog / blocked\" 2026-10-26. Do NOT re-list in \"Do now\". Same treatment and same reasoning as brokerage_email_sent: it was cut down twice (full paste-ready draft 2026-09-18, then the recipient looked up and verified 2026-10-19 -- matt@urban-living.com plus the contact form) and moved neither time. Seven listings is past the point where re-listing costs the weekly list more credibility than the item is worth. It remains rank 3 in link_targets ON THE MERITS and is still worth doing: their homepage mentions \"Riva\" three times. Draft and recipient preserved verbatim in ACTION-QUEUE.md. Reopens instantly on the owner reply \"urbnlivn emailed\" or \"urbnlivn declined\". [CARRIED FORWARD from the 2026-11-23 snapshot: not separately re-reported by Tier 1 on 2026-11-30; these items are parked in ACTION-QUEUE.md -> Backlog and their state closes only on the owner's word.]",
+  "eastlake_community_council_email": "NOT DONE, carried 4 weeks -> HARD DEADLINE OF 2026-11-09 REACHED, so MOVED TO \"## Backlog / blocked\" 2026-11-09 under the same rule that parked the urbnlivn and brokerage emails. Do NOT re-list in \"Do now\". The deadline was set explicitly in ACTION-QUEUE.md on 2026-11-02 and Tier 1 reports no evidence either way, which under the rule as written means not moved. The item is not broken and not too hard (address info@eastlakeseattle.org verified, full paste-ready draft retained in Backlog, no login, ~3 min) -- it is blocked on owner action alone. Revives to \"Do now\" the moment the owner says the word. Was rank 4 in link_targets; retiring it EXHAUSTS the ranked list. [CARRIED FORWARD from the 2026-11-23 snapshot: not separately re-reported by Tier 1 on 2026-11-30; these items are parked in ACTION-QUEUE.md -> Backlog and their state closes only on the owner's word.]",
+  "brokerage_email_sent": "NOT DONE, carried 5 weeks -> MOVED TO \"## Backlog / blocked\" 2026-10-12, still there. Do NOT re-list in \"Do now\". Draft preserved in ACTION-QUEUE.md; reopens on \"brokerage contact: <name or email>\". [CARRIED FORWARD from the 2026-11-23 snapshot: not separately re-reported by Tier 1 on 2026-11-30; these items are parked in ACTION-QUEUE.md -> Backlog and their state closes only on the owner's word.]",
+  "cb_danforth_bio_page_updated": "DONE and CLOSED 2026-10-05, re-confirmed live 2026-10-12, 2026-10-19, 2026-10-26 and 2026-11-02. Same event as first_inbound_link_milestone. Lives in ACTION-QUEUE \"## Done\". [CARRIED FORWARD from the 2026-11-23 snapshot: not separately re-reported by Tier 1 on 2026-11-30; these items are parked in ACTION-QUEUE.md -> Backlog and their state closes only on the owner's word.]",
+  "rela_support_chase_item_5": "NARROWED 2026-10-26, not closed, and unchanged 2026-11-02: og:url confirmed still live, og:locale and twitter:card still absent, so item 5 remains TWO missing social tags. Stays in Backlog with the edited draft message in ACTION-QUEUE.md. [CARRIED FORWARD from the 2026-11-23 snapshot: not separately re-reported by Tier 1 on 2026-11-30; these items are parked in ACTION-QUEUE.md -> Backlog and their state closes only on the owner's word.]",
+  "link_targets_list_exhausted": "RESOLVED 2026-11-16 -- the list is RESTOCKED and this entry is closed. The maintainer task escalated 2026-11-09 is done: eight candidate domains checked live with a browser UA, producing one genuinely new FREE target with a verified editorial address (The Registry, news.theregistryps.com, letters@theregistryps.com -- now rank 6 and FIRST in the new link_targets.draw_order, and \"Do now\" item 1), plus two PAID directory options at ranks 7-8 ranked last on purpose and explicitly not recommended, plus a rejected_candidates list recording four exclusions with reasons. Most important exclusion: lakeunionbeat.com is dead and re-registered as gambling spam despite still being cited as an Eastlake news source by a City of Seattle document -- a link from it would be actively harmful. THE REAL FINDING: the binding constraint on the #1 lever is no longer a shortage of targets. Ranks 3 and 4 (urbnlivn matt@urban-living.com, ECC info@eastlakeseattle.org) are free, one email each, and both recipients were RE-VERIFIED LIVE on 2026-11-16; they sit in Backlog only because the email was never sent. [CARRIED FORWARD from the 2026-11-23 snapshot: not separately re-reported by Tier 1 on 2026-11-30; these items are parked in ACTION-QUEUE.md -> Backlog and their state closes only on the owner's word.]",
+  "compass_deep_fetch_dormant": "NEW 2026-11-16, Tier 2 decision. compass.com moved from competitors.json deep_fetch to deep_fetch_dormant after a SECOND consecutive bot-mitigated HTTP 202 empty-body fetch failure, which was the trigger condition written into ACTION-QUEUE.md on 2026-11-09. Tier 1 reported the fact and left the call to Tier 2. URL and redirect target unchanged across every run, so this is bot mitigation, NOT a page change: title/meta (2026-11-02) and json_ld_types (2026-10-19) remain carried forward here with provenance rather than nulled. Reinstate to deep_fetch if it ever returns a body again. windermere.com is now the only weekly competitor deep fetch. [CARRIED FORWARD from the 2026-11-23 snapshot: not separately re-reported by Tier 1 on 2026-11-30; these items are parked in ACTION-QUEUE.md -> Backlog and their state closes only on the owner's word.]"
  }
 }
